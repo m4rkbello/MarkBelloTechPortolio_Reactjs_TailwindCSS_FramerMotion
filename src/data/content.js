@@ -298,7 +298,7 @@ export const PROJECTS = [
     category: 'Web Application',
     description: 'Full-stack React web app with an Upstash-backed API, deployed on Render.', // TODO: confirm what it does
     tags: ['React', 'Lucide React', 'React Hot Toast', 'Axios', 'DaisyUI', 'Upstash', 'CORS', 'Dotenv'],
-    image: '', // TODO: add screenshot
+    image: '',
     href: 'https://wishtahan.onrender.com/',
     github: 'https://github.com/m4rkbello/WISHTAHAN',
   },
@@ -390,7 +390,7 @@ export const PROJECTS = [
   },
 ];
 
-// ---- Project categories: 'web', 'mobile', 'iot', 'ai', 'others' -----------
+
 const PROJECT_AREAS = {
   'TremorPH': ['mobile'],
   'Centsible (centsibleph)': ['mobile'],
@@ -414,7 +414,7 @@ PROJECTS.forEach((project) => {
   project.areas = PROJECT_AREAS[project.title] ?? ['others'];
 });
 
-// ---- Experience (old details merged in, newest first) -----------------------
+
 export const EXPERIENCE = [
   {
     role: 'Senior Full-Stack Web & Mobile Developer',
@@ -461,7 +461,6 @@ export const EXPERIENCE = [
   },
 ];
 
-// GitHub analytics (external image services; green-on-black to match the site)
 const U = 'm4rkbello';
 export const GH_IMAGES = {
   stats: `https://github-readme-stats.vercel.app/api?username=${U}&show_icons=true&include_all_commits=true&bg_color=000000&title_color=00FF00&text_color=FFFFFF&icon_color=00FF00&border_color=00FF0040&border_radius=12`,
