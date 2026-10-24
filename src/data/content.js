@@ -1,16 +1,6 @@
-// ---------------------------------------------------------------------------
-// Merged portfolio data: new AI-focused content + details from the old portfolio.
-// Images live in your project's /public folder:
-//   public/images/profile/MARKBELLO.jpg
-//   public/images/projects/*.png
-//   public/CV/RESUME(MARK_BELLO).pdf
-// Lines marked TODO need your confirmation (wrong or missing in the old file).
-// ---------------------------------------------------------------------------
-
 export const GITHUB = 'https://github.com/m4rkbello';
 export const EMAIL = 'mailto:contact@m4rkbello.dev';
 
-// ---- Brand / hero / about / contact (from the old portfolio) ---------------
 export const BRAND = {
   name: 'M4RKBELLO',
   resume: '/CV/RESUME(MARK_BELLO).pdf',
@@ -56,7 +46,6 @@ export const CONTACT = {
   ],
 };
 
-// ---- Existing new-portfolio content (unchanged) ----------------------------
 export const TYPING_LINES = [
   'Exploring Artificial Intelligence.',
   'Building MCP Servers & AI Agents.',
@@ -165,7 +154,6 @@ export const HARDWARE_FOCUS = [
   'Robotics & Autonomous Systems',
 ];
 
-// ---- Stack (old skills merged in) -------------------------------------------
 export const STACK_CARDS = [
   {
     icon: 'code',
@@ -229,8 +217,6 @@ export const STACK_CARDS = [
   },
 ];
 
-// ---- Projects (new + old merged, with images) ------------------------------
-// href = live link (falls back to GitHub). image = file in /public/images/projects.
 export const PROJECTS = [
   {
     title: 'TremorPH',
@@ -238,7 +224,7 @@ export const PROJECTS = [
     description:
       'Real-time Philippine earthquake monitoring mobile application powered by Supabase Realtime and Google OAuth authentication.',
     tags: ['React Native', 'Expo', 'Supabase', 'OAuth'],
-    image: '', // TODO: add e.g. '/images/projects/tremorph.png'
+    image: '',
     href: GITHUB,
     github: GITHUB,
   },
@@ -248,7 +234,7 @@ export const PROJECTS = [
     description:
       'Cross-platform personal expense tracker engineered with Expo Router and NativeWind for fast daily logging and clear budget views.',
     tags: ['React Native', 'Expo Router', 'NativeWind', 'TypeScript'],
-    image: '', // TODO: add e.g. '/images/projects/centsible.png'
+    image: '',
     href: GITHUB,
     github: GITHUB,
   },
@@ -265,7 +251,6 @@ export const PROJECTS = [
   {
     title: 'SafeSearch',
     category: 'Mobile App',
-    // TODO: confirm description and live link (old link pointed to a different project).
     description:
       'Mobile app built with React Native and Expo, using Google Firebase, Google Geolocation and the SKYSMS API.',
     tags: ['React Native', 'Expo', 'NativeWind', 'Firebase', 'Google Geolocation', 'SKYSMS API'],
@@ -279,8 +264,8 @@ export const PROJECTS = [
     description:
       'Web application to streamline rice mill operations: inventory tracking, production scheduling, and employee management, with real-time updates. Hosted on a LAN.',
     tags: ['React', 'Vite', 'TailwindCSS', 'MantineJS', 'Laravel API', 'MySQL', 'LAN Hosting'],
-    image: '', // TODO: old file reused the HUD portfolio image; add a real screenshot
-    href: GITHUB, // TODO: add live link or repo
+    image: '',
+    href: GITHUB,
     github: GITHUB,
   },
   {
@@ -291,12 +276,12 @@ export const PROJECTS = [
     tags: ['React', 'Vite', 'TailwindCSS', 'DaisyUI', 'Axios', 'Redux', 'Laravel', 'MySQL', 'cPanel'],
     image: '/images/projects/dtrms.png',
     href: 'https://markbello-dtrms.netlify.app/admin/login',
-    github: GITHUB, // TODO: old file pointed to the ChatGPT clone repo; add the DTRMS repo
+    github: GITHUB,
   },
   {
     title: 'Wishtahan',
     category: 'Web Application',
-    description: 'Full-stack React web app with an Upstash-backed API, deployed on Render.', // TODO: confirm what it does
+    description: 'Full-stack React web app with an Upstash-backed API, deployed on Render.',
     tags: ['React', 'Lucide React', 'React Hot Toast', 'Axios', 'DaisyUI', 'Upstash', 'CORS', 'Dotenv'],
     image: '',
     href: 'https://wishtahan.onrender.com/',
