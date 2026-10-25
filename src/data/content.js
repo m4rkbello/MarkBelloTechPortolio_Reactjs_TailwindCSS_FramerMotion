@@ -373,6 +373,16 @@ export const PROJECTS = [
     href: 'https://donnamariemendez.netlify.app/',
     github: 'https://github.com/m4rkbello/Madonna',
   },
+    {
+    title: 'MoneyQ - Smart Financial Expense Tracker with ',
+    category: 'Web Application',
+    description:
+      'Scroll-driven gallery that displays images and flowers as you scroll down the page.',
+    tags: ['React', 'Vite', 'TailwindCSS', 'Framer Motion'],
+    image: 'madonna.png',
+    href: '',
+    github: 'https://github.com/m4rkbello/MoneyQ_ReactNativeZustandGeminiAISupabase',
+  },
 ];
 
 
@@ -398,7 +408,6 @@ const PROJECT_AREAS = {
 PROJECTS.forEach((project) => {
   project.areas = PROJECT_AREAS[project.title] ?? ['others'];
 });
-
 
 export const EXPERIENCE = [
   {
@@ -456,10 +465,17 @@ export const GH_IMAGES = {
 };
 
 export const DIRECTION = [
+  
   { verb: 'Explore', target: 'Artificial Intelligence' },
+
   { verb: 'Build', target: 'MCP Servers & AI Agents' },
+
   { verb: 'Orchestrate', target: 'Agentic Workflows' },
+
   { verb: 'Experiment', target: 'Machine Learning' },
+
   { verb: 'Connect', target: 'AI Hardware & IoT' },
+
   { verb: 'Innovate', target: 'Intelligent Real-World Systems' },
+
 ];
