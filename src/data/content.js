@@ -465,17 +465,10 @@ export const GH_IMAGES = {
 };
 
 export const DIRECTION = [
-  
   { verb: 'Explore', target: 'Artificial Intelligence' },
-
   { verb: 'Build', target: 'MCP Servers & AI Agents' },
-
   { verb: 'Orchestrate', target: 'Agentic Workflows' },
-
   { verb: 'Experiment', target: 'Machine Learning' },
-
   { verb: 'Connect', target: 'AI Hardware & IoT' },
-
   { verb: 'Innovate', target: 'Intelligent Real-World Systems' },
-
 ];
