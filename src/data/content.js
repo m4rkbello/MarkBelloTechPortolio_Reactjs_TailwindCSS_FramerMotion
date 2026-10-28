@@ -383,6 +383,17 @@ export const PROJECTS = [
     href: 'https://github.com/m4rkbello/MoneyQ_ReactNativeZustandGeminiAISupabase',
     github: 'https://github.com/m4rkbello/MoneyQ_ReactNativeZustandGeminiAISupabase',
   },
+    {
+    title: 'Something working...',
+    category: 'Something working...',
+    description:
+      'Something working...',
+    tags: ['Something working...'],
+    image: 'Something working...',
+    href: 'Something working...',
+    github: 'Something working...',
+  },
+  
 ];
 
 
