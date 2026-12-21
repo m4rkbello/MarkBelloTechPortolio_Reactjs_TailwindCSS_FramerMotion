@@ -4,6 +4,7 @@ import Header from './Header';
 import Sidebar from './Sidebar';
 import Footer from './Footer';
 import CursorGlow from './CursorGlow';
+import ChatBot from './ChatBot'; // ← ADDED (edit 1)
 import { NAV_LINKS } from '../constant/navLinks';
 
 export default function Layout({ children }) {
@@ -94,6 +95,8 @@ export default function Layout({ children }) {
         <div className="lg:pl-16">
           <Footer />
         </div>
+
+        <ChatBot /> {/* ← ADDED (edit 2) */}
       </div>
     </MotionConfig>
   );
