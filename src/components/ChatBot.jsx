@@ -4,7 +4,7 @@ import { Bot, Send, X } from 'lucide-react';
 import { askGemini } from '../lib/gemini';
 
 const GREETING =
-  "Hi! I'm MarkBot. Ask me anything about Mark Bello: his skills, projects, experience, or how to contact him.";
+  "Hi! I'm BoyBoy Bot. Ask me anything about Mark Bello: his skills, projects, experience, or how to contact him.";
 
 const SUGGESTIONS = [
   'What is Mark\u2019s tech stack?',
@@ -12,6 +12,12 @@ const SUGGESTIONS = [
   'What is his work experience?',
   'How can I contact him?',
 ];
+
+// Simple greetings are answered instantly, without using your API quota.
+const GREETING_PATTERN =
+  /^(hi|hello|hey|yo|good (morning|afternoon|evening)|kumusta|kamusta|maayong (buntag|hapon|gabii))( there| po)?[\s!.?]*$/i;
+const GREETING_REPLY =
+  'Hello! \u{1F44B} Great to have you here. What would you like to know about Mark? Tap a question below or type your own.';
 
 export default function ChatBot() {
   const [open, setOpen] = useState(false);
@@ -31,6 +37,9 @@ export default function ChatBot() {
     return () => window.removeEventListener('keydown', onKey);
   }, [open]);
 
+  // Keep offering questions the visitor hasn't asked yet.
+  const remaining = SUGGESTIONS.filter((s) => !messages.some((m) => m.content === s));
+
   async function send(text) {
     const content = text.trim();
     if (!content || loading) return;
@@ -39,6 +48,14 @@ export default function ChatBot() {
     setMessages(next);
     setInput('');
     setLoading(true);
+
+    if (GREETING_PATTERN.test(content)) {
+      setTimeout(() => {
+        setMessages((m) => [...m, { role: 'assistant', content: GREETING_REPLY }]);
+        setLoading(false);
+      }, 500);
+      return;
+    }
 
     try {
       const reply = await askGemini(next.slice(1)); // skip UI-only greeting
@@ -104,9 +121,9 @@ export default function ChatBot() {
                 </div>
               )}
 
-              {messages.length === 1 && !loading && (
+              {!loading && remaining.length > 0 && (
                 <div className="flex flex-wrap gap-2 pt-1">
-                  {SUGGESTIONS.map((s) => (
+                  {remaining.map((s) => (
                     <button
                       key={s}
                       onClick={() => send(s)}
