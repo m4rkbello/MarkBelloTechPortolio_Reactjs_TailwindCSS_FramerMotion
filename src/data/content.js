@@ -373,20 +373,21 @@ export const PROJECTS = [
     href: 'https://donnamariemendez.netlify.app/',
     github: 'https://github.com/m4rkbello/Madonna',
   },
-    {
-    title: 'MoneyQ - Smart Financial Expense Tracker with ',
-    category: 'Web Application',
+  {
+    title: 'MoneyQ - Smart Financial Expense Tracker with Financial Insights',
+    category: 'Mobile FinTech',
     description:
-      'Scroll-driven gallery that displays images and flowers as you scroll down the page.',
-    tags: ['React', 'Vite', 'TailwindCSS', 'Framer Motion'],
-    image: 'madonna.png',
-    href: '',
+      'Mobile expense tracker that monitors spending by day, week, month and year, tracks goals, and delivers Gemini-powered financial insights, backed by Supabase.',
+    tags: ['React Native', 'Expo', 'TailwindCSS', 'Zustand', 'Google Gemini', 'Supabase'],
+    image: 'moneyq.png',
+    href: 'https://github.com/m4rkbello/MoneyQ_ReactNativeZustandGeminiAISupabase',
     github: 'https://github.com/m4rkbello/MoneyQ_ReactNativeZustandGeminiAISupabase',
   },
 ];
 
 
 const PROJECT_AREAS = {
+    'MoneyQ - Smart Financial Expense Tracker with Financial Insights': ['mobile', 'ai'],
   'TremorPH': ['mobile'],
   'Centsible (centsibleph)': ['mobile'],
   'Philippine Address Selector': ['web'],
