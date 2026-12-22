@@ -390,6 +390,30 @@ export const PROJECTS = [
   },
 ];
 
+// ---- Project categories: 'web', 'mobile', 'iot', 'ai', 'others' -----------
+const PROJECT_AREAS = {
+  'TremorPH': ['mobile'],
+  'Centsible (centsibleph)': ['mobile'],
+  'Philippine Address Selector': ['web'],
+  'SafeSearch': ['mobile'],
+  'Loronix Ricemill Management System (LoRMS)': ['web'],
+  'DTRMS + QR (Daily Time Records Monitoring System)': ['web'],
+  'Wishtahan': ['web'],
+  'PangutanAI': ['web', 'ai'],
+  "Mark Bello's Bio System HUD Portfolio": ['web'],
+  'Modern 3D Portfolio': ['web'],
+  'Parallax Effect': ['web'],
+  'Redux State Management CRUD': ['web'],
+  'ChatGPT Clone UI': ['web'],
+  'SWELDO': ['web'],
+  'My Heart Went Nice': ['web'],
+  'Madonna': ['web'],
+};
+
+PROJECTS.forEach((project) => {
+  project.areas = PROJECT_AREAS[project.title] ?? ['others'];
+});
+
 // ---- Experience (old details merged in, newest first) -----------------------
 export const EXPERIENCE = [
   {
