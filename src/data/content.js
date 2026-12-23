@@ -389,7 +389,7 @@ export const PROJECTS = [
     description:
       'A web app for browsing public holidays by country and year, with holiday search, month filters and a next-holiday highlight to help plan trips, days off and long weekends.',
     tags: ['React', 'JavaScript', 'REST API', 'Netlify'],
-    image: '/projects/holidates.png',
+    image: 'holidates.png',
     href: 'https://holidate.netlify.app/',
     github: 'https://github.com/m4rkbello/Holidates',
   },
@@ -425,6 +425,7 @@ const PROJECT_AREAS = {
   'SWELDO': ['web'],
   'My Heart Went Nice': ['web'],
   'Madonna': ['web'],
+  'Holidates': ['web'],
 };
 
 PROJECTS.forEach((project) => {
