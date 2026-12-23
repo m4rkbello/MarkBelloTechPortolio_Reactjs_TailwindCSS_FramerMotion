@@ -383,6 +383,16 @@ export const PROJECTS = [
     href: 'https://github.com/m4rkbello/MoneyQ_ReactNativeZustandGeminiAISupabase',
     github: 'https://github.com/m4rkbello/MoneyQ_ReactNativeZustandGeminiAISupabase',
   },
+  {
+    title: 'Holidates - A List of World Holidays',
+    category: 'Web Development',
+    description:
+      'A web app for browsing public holidays by country and year, with holiday search, month filters and a next-holiday highlight to help plan trips, days off and long weekends.',
+    tags: ['React', 'JavaScript', 'REST API', 'Netlify'],
+    image: '/projects/holidates.png',
+    href: 'https://holidate.netlify.app/',
+    github: 'https://github.com/m4rkbello/Holidates',
+  },
     {
     title: 'Something working...',
     category: 'Something working...',
