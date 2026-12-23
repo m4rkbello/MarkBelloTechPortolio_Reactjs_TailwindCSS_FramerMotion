@@ -406,7 +406,6 @@ export const PROJECTS = [
   
 ];
 
-
 const PROJECT_AREAS = {
     'MoneyQ - Smart Financial Expense Tracker with Financial Insights': ['mobile', 'ai'],
   'TremorPH': ['mobile'],
