@@ -3,7 +3,7 @@ export const EMAIL = 'mailto:contact@m4rkbello.dev';
 
 export const BRAND = {
   name: 'M4RKBELLO',
-  resume: '/CV/RESUME(MARK_BELLO).pdf',
+  resume: '',
 };
 
 export const HERO = {
