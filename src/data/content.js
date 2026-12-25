@@ -393,6 +393,16 @@ export const PROJECTS = [
     href: 'https://holidate.netlify.app/',
     github: 'https://github.com/m4rkbello/Holidates',
   },
+  {
+    title: 'Something working...',
+    category: 'Something working...',
+    description:
+      'Something working...',
+    tags: ['Something working...'],
+    image: 'Something working...',
+    href: 'Something working...',
+    github: 'Something working...',
+  },
     {
     title: 'Something working...',
     category: 'Something working...',
