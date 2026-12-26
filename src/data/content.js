@@ -413,6 +413,17 @@ export const PROJECTS = [
     href: 'Something working...',
     github: 'Something working...',
   },
+      {
+    title: 'Something working...',
+    category: 'Something working...',
+    description:
+      'Something working...',
+    tags: ['Something working...'],
+    image: 'Something working...',
+    href: 'Something working...',
+    github: 'Something working...',
+  },
+  
   
 ];
 
