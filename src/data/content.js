@@ -393,6 +393,15 @@ export const PROJECTS = [
     href: 'https://holidate.netlify.app/',
     github: 'https://github.com/m4rkbello/Holidates',
   },
+      title: 'Holidates - A List of World Holidays',
+    category: 'Web Application',
+    description:
+      'Browse public holidays by country and year, with search, month filters and a next-holiday highlight to help plan trips, days off and long weekends.',
+    tags: ['React', 'JavaScript', 'REST API', 'Netlify'],
+    image: 'holidates.png',
+    href: 'https://holidate.netlify.app/',
+    github: 'https://github.com/m4rkbello/Holidates',
+  },
 ];
 
 const PROJECT_AREAS = {
