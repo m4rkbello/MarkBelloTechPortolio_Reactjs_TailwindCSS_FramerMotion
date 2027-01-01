@@ -403,6 +403,16 @@ export const PROJECTS = [
     href: 'Loading...',
     github: 'Loading...',
   },
+    {
+    title: 'Loading...',
+    category: 'Loading...',
+    description:
+      'Loading...',
+    tags: ['Loading...'],
+    image: 'Loading...',
+    href: 'Loading...',
+    github: 'Loading...',
+  },
 ];
 
 const PROJECT_AREAS = {
